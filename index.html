@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Camera LUT - Pro Edition</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  
+  <div class="header">
+    <h1>Camera LUT</h1>
+    <p>14 Professional Profiles</p>
+  </div>
+
+  <!-- KATEGORI 1: MALAM -->
+  <div class="cat-title">🌙 Night & Urban</div>
+  <div class="lut-grid">
+    <div class="lut-card active" data-lut="cinematic" onclick="selectCard(this)">
+      <div class="lut-title">Night Cinematic Pro</div>
+      <div class="lut-desc">Moody urban night. Deep navy shadows, warm amber highlights.</div>
+    </div>
+    <div class="lut-card" data-lut="iphone" onclick="selectCard(this)">
+      <div class="lut-title">iPhone Night Mode</div>
+      <div class="lut-desc">Clean, natural. Neutral white balance, realistic skin.</div>
+    </div>
+    <div class="lut-card" data-lut="cyberpunk" onclick="selectCard(this)">
+      <div class="lut-title">Cyberpunk Neon</div>
+      <div class="lut-desc">Futuristic vibe. Deep blues, neon magenta, high contrast.</div>
+    </div>
+  </div>
+
+  <!-- KATEGORI 2: ALAM -->
+  <div class="cat-title">🌅 Nature & Sky</div>
+  <div class="lut-grid">
+    <div class="lut-card" data-lut="sunset" onclick="selectCard(this)">
+      <div class="lut-title">Golden Hour Sunset</div>
+      <div class="lut-desc">Warm golden light, orange skies, rich purple shadows.</div>
+    </div>
+    <div class="lut-card" data-lut="greenery" onclick="selectCard(this)">
+      <div class="lut-title">Lush Greenery</div>
+      <div class="lut-desc">Vibrant plants. Fresh green boost, clean whites, natural.</div>
+    </div>
+    <div class="lut-card" data-lut="pastel" onclick="selectCard(this)">
+      <div class="lut-title">Pastel Clouds</div>
+      <div class="lut-desc">Dreamy and soft. Lifted blacks, creamy pastel tones.</div>
+    </div>
+    <div class="lut-card" data-lut="sky" onclick="selectCard(this)">
+      <div class="lut-title">Clear Sky Blue</div>
+      <div class="lut-desc">Crisp daytime. Deep blue skies, high clarity, punchy.</div>
+    </div>
+    <div class="lut-card" data-lut="forest" onclick="selectCard(this)">
+      <div class="lut-title">Moody Forest</div>
+      <div class="lut-desc">Dark, atmospheric. Teal shadows, muted earthy greens.</div>
+    </div>
+  </div>
+
+  <!-- KATEGORI 3: SINEMATIK -->
+  <div class="cat-title">🎬 Cinematic & Film</div>
+  <div class="lut-grid">
+    <div class="lut-card" data-lut="tealorange" onclick="selectCard(this)">
+      <div class="lut-title">Teal & Orange</div>
+      <div class="lut-desc">Hollywood blockbuster. Cyan shadows, warm skin tones.</div>
+    </div>
+    <div class="lut-card" data-lut="vintage" onclick="selectCard(this)">
+      <div class="lut-title">Vintage Film</div>
+      <div class="lut-desc">Nostalgic. Faded blacks, yellow-green tint, classic look.</div>
+    </div>
+    <div class="lut-card" data-lut="matte" onclick="selectCard(this)">
+      <div class="lut-title">Faded Matte</div>
+      <div class="lut-desc">Trendy flat look. Lifted blacks, low contrast, muted.</div>
+    </div>
+  </div>
+
+  <!-- KATEGORI 4: REALIS & PORTRET -->
+  <div class="cat-title">👤 Portrait & Realism</div>
+  <div class="lut-grid">
+    <div class="lut-card" data-lut="warm" onclick="selectCard(this)">
+      <div class="lut-title">Warm Portrait</div>
+      <div class="lut-desc">Flattering skin. Warm glow, protected highlights, soft.</div>
+    </div>
+    <div class="lut-card" data-lut="crisp" onclick="selectCard(this)">
+      <div class="lut-title">Universal Crisp</div>
+      <div class="lut-desc">Everyday use. Enhanced micro-contrast, crisp details.</div>
+    </div>
+    <div class="lut-card" data-lut="human" onclick="selectCard(this)">
+      <div class="lut-title">Human Eye Perception</div>
+      <div class="lut-desc">Ultimate realism. Biological tone-mapping, zero cast.</div>
+    </div>
+  </div>
+
+  <!-- CONTROLS -->
+  <div class="controls">
+    <label for="size">Resolution</label>
+    <div class="select-wrapper">
+      <select id="size">
+        <option value="33">33-Point (Fast / ~2MB)</option>
+        <option value="64">64-Point (High Precision / ~14MB)</option>
+      </select>
+    </div>
+    <button id="downloadBtn">Download .CUBE</button>
+    <div id="status"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
